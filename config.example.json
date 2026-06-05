@@ -1,0 +1,9 @@
+{
+  "server": "https://ntfy.sh",
+  "topics": ["your-topic-name"],
+  "username": null,
+  "password": null,
+  "token": null,
+  "reconnect_delay_seconds": 5,
+  "app_name": "ntfy"
+}
