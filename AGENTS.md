@@ -1,4 +1,4 @@
-# ntfy-toast
+# ntfy-wsl-toast
 
 Instructions for how the AI agent operates this project/repo.
 
@@ -57,7 +57,7 @@ ntfy.sh  →  [httpx stream]  →  listener.py (WSL2)  →  toast.py  →  power
 ## Project Structure
 
 ```
-ntfy-toast/
+ntfy-wsl-toast/
   pyproject.toml
   uv.lock
   config.example.json
@@ -78,16 +78,16 @@ uv tool install .          # install from local checkout
 uv tool install . --force  # reinstall after code changes
 ```
 
-This places the `ntfy-toast` binary on PATH (`~/.local/bin/`).
+This places the `ntfy-wsl-toast` binary on PATH (`~/.local/bin/`).
 
 ## Scripts
 
 | Command | Purpose |
 |---------|---------|
-| `uv run ntfy-toast` | Start the listener (development, uses local source) |
-| `uv run ntfy-toast --test` | Fire a dummy toast to verify the BurntToast bridge |
-| `uv run ntfy-toast --topics t1,t2` | Override topics from config at runtime |
-| `ntfy-toast` | Run via tool install (after `uv tool install .`) |
+| `uv run ntfy-wsl-toast` | Start the listener (development, uses local source) |
+| `uv run ntfy-wsl-toast --test` | Fire a dummy toast to verify the BurntToast bridge |
+| `uv run ntfy-wsl-toast --topics t1,t2` | Override topics from config at runtime |
+| `ntfy-wsl-toast` | Run via tool install (after `uv tool install .`) |
 
 ## Lint / Typecheck
 

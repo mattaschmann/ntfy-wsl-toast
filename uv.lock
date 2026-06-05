@@ -296,7 +296,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ntfy-toast"
+name = "ntfy-wsl-toast"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [

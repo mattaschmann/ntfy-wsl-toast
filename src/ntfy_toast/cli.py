@@ -14,7 +14,7 @@ from ntfy_toast.toast import ensure_powershell, send_toast
 
 app = typer.Typer(add_completion=False)
 
-CONFIG_DIR = Path.home() / ".config" / "ntfy-toast"
+CONFIG_DIR = Path.home() / ".config" / "ntfy-wsl-toast"
 DEFAULT_CONFIG = CONFIG_DIR / "config.json"
 LOG_FILE = CONFIG_DIR / "ntfy.log"
 LOG_MAX_BYTES = 5 * 1024 * 1024

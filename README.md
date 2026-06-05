@@ -1,4 +1,4 @@
-# ntfy-toast
+# ntfy-wsl-toast
 
 A lightweight Python client that subscribes to [ntfy.sh](https://ntfy.sh) topics and delivers native Windows 11 toast notifications via BurntToast — designed to run inside WSL2.
 
@@ -36,22 +36,24 @@ Verify:
 powershell.exe -Command "New-BurntToastNotification -Text 'BurntToast', 'It works!'"
 ```
 
-### 2. Install ntfy-toast
+### 2. Install ntfy-wsl-toast
 
 ```bash
-uv tool install .          # from local checkout
+git clone https://github.com/mattaschmann/ntfy-wsl-toast.git
+cd ntfy-wsl-toast
+uv tool install .          # install from local checkout
 uv tool install . --force  # reinstall after code changes
 ```
 
 Or run directly from source during development:
 
 ```bash
-uv run ntfy-toast
+uv run ntfy-wsl-toast
 ```
 
 ## Configuration
 
-Create `~/.config/ntfy-toast/config.json`:
+Create `~/.config/ntfy-wsl-toast/config.json`:
 
 ```json
 {
@@ -74,10 +76,10 @@ export NTFY_PASSWORD="pass"
 ## Usage
 
 ```bash
-ntfy-toast                        # start listening (uses ~/.config/ntfy-toast/config.json)
-ntfy-toast --test                 # fire a test toast to verify the bridge
-ntfy-toast --topics alerts,logs   # override topics at runtime
-ntfy-toast --config ./my.json     # use a custom config path
+ntfy-wsl-toast                        # start listening (uses ~/.config/ntfy-wsl-toast/config.json)
+ntfy-wsl-toast --test                 # fire a test toast to verify the bridge
+ntfy-wsl-toast --topics alerts,logs   # override topics at runtime
+ntfy-wsl-toast --config ./my.json     # use a custom config path
 ```
 
 ## Priority → Sound Mapping
@@ -92,7 +94,7 @@ ntfy-toast --config ./my.json     # use a custom config path
 
 ```bash
 uv sync                          # install deps
-uv run ntfy-toast --test         # verify bridge
+uv run ntfy-wsl-toast --test         # verify bridge
 uv run ruff check src/           # lint
 uv run ruff format --check src/  # format check
 uv run mypy src/                 # type check
